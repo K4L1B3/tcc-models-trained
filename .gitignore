@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# uv
+.uv/
+
+# Model weights (pretrained downloads + training outputs)
+*.pt
+*.pth
+*.onnx
+
+# Training / experiment outputs
+runs/
+mlruns/
+mlflow.db
+mlflow.db-*
+wandb/
+
+# Datasets (Roboflow exports)
+*/TCC---*/
+
+# Editor / tooling
+.claude/

@@ -1,0 +1,9 @@
+[project]
+name = "classification-mango-leaf"
+version = "0.1.0"
+description = "TCC - classificacao de doencas em folha de manga (tracking MLflow)"
+requires-python = ">=3.12"
+# so o mlflow: o treino (ultralytics/torch) roda no RunPod, aqui e so a UI/tracking
+dependencies = [
+    "mlflow==3.14.0",
+]

@@ -1,0 +1,4 @@
+modelo,mAP50,mAP50-95,latencia_ms,H3_mAP50>=0.70
+yolo11n,0.9634,0.8406,1.0,PASSOU
+yolov8n,0.9597,0.8308,0.66,PASSOU
+yolo26n,0.9564,0.8307,1.28,PASSOU

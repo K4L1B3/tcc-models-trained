@@ -1,0 +1,4 @@
+modelo,f1_macro,acuracia,meta_F1>=0.8
+yolov8-cls,0.9503,0.95,PASSOU
+efficientnet,0.9332,0.9444,PASSOU
+mobilenetv3,0.9302,0.9333,PASSOU

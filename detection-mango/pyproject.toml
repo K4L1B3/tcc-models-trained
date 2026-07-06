@@ -1,0 +1,18 @@
+[project]
+name = "detection-mango"
+version = "0.1.0"
+description = "TCC - comparacao de detectores YOLO para deteccao de manga"
+requires-python = ">=3.12"
+dependencies = [
+    "ultralytics>=8.3",
+    "torch>=2.2",
+    "mlflow>=3.14",
+    "roboflow>=1.1",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "pyyaml>=6.0",
+]
+
+# Nao empacotamos nada: main.py e um script, nao uma lib.
+[tool.uv]
+package = false

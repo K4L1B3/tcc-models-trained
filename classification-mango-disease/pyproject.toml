@@ -1,0 +1,32 @@
+# Ver os experimentos no MLflow (usa mlflow.db ja migrado do mlruns/):
+#   uv run mlflow server --backend-store-uri sqlite:///mlflow.db
+# -> http://127.0.0.1:5000
+# (o --backend-store-uri e obrigatorio: file store './mlruns' esta deprecado no mlflow 3.14)
+#
+# Reproduzir o treino (roda no RunPod, nao local):
+#   uv run --group train python main.py
+
+[project]
+name = "classification-mango-disease"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mlflow==3.14.0",
+]
+
+# Stack de treino do main.py — pesado (torch etc.), so instala quando precisar.
+[dependency-groups]
+train = [
+    "ultralytics",
+    "roboflow",
+    "torch",
+    "torchvision",
+    "matplotlib",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "pyyaml",
+]
+
+[tool.uv]
+package = false
