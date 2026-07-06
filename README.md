@@ -51,4 +51,10 @@ instalado quando necessário (`uv run --group train ...`, já embutido no `make 
 - Tudo logado no MLflow (`mlflow.db` sqlite); se o MLflow falhar, o treino segue sem
   tracking.
 
-Datasets: Roboflow Universe (workspace `machine-learn-xxiwx`), licença CC BY 4.0.
+## Datasets (Roboflow)
+
+Workspace `machine-learn-xxiwx`, licença CC BY 4.0.
+
+- `detection-mango/` — [tcc-detector-de-manga](https://app.roboflow.com/machine-learn-xxiwx/tcc-detector-de-manga/5)
+- `classification-mango-disease/` — [tcc-doenca-em-fruto](https://app.roboflow.com/machine-learn-xxiwx/tcc-doenca-em-fruto/4)
+- `classification-mango-leaf/` — [tcc-doenca-de-folha](https://app.roboflow.com/machine-learn-xxiwx/tcc-doenca-de-folha/15)
